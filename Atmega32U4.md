@@ -1,0 +1,1 @@
+For Atmega32U4-based board (like Arduino Leonardo), the GSCLK is on pin OC3A
